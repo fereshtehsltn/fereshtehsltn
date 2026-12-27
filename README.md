@@ -11,7 +11,6 @@ Neuroscience &nbsp;·&nbsp; Neuropharmacology &nbsp;·&nbsp; Molecular Biology
 [LinkedIn](https://www.linkedin.com/in/fereshteh-soltani-0004b3357/) &nbsp;/&nbsp;
 [ORCID](https://orcid.org/0000-0002-3952-590X) &nbsp;/&nbsp;
 [Google Scholar](https://scholar.google.com/citations?user=sQsoPCUAAAAJ&hl=en) &nbsp;/&nbsp;
-
 </div>
 
 <br>
