@@ -10,7 +10,8 @@ Neuroscience &nbsp;·&nbsp; Neuropharmacology &nbsp;·&nbsp; Molecular Biology
 [Email](mailto:soltanifereshteh98@gmail.com) &nbsp;/&nbsp;
 [LinkedIn](https://www.linkedin.com/in/fereshteh-soltani-0004b3357/) &nbsp;/&nbsp;
 [ORCID](https://orcid.org/0000-0002-3952-590X) &nbsp;/&nbsp;
-[Google Scholar](https://scholar.google.com/citations?user=sQsoPCUAAAAJ&hl=en) &nbsp;/&nbsp;
+[Google Scholar](https://scholar.google.com/citations?user=sQsoPCUAAAAJ&hl=en)
+
 </div>
 
 <br>
